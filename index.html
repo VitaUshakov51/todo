@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+  <title>ToDo List</title>
+</head>
+
+<body >
+  <div class="overlay" id="overlay"></div>
+  <main class="main" id="main"> 
+    <div class="main__container">
+      <button class="main__add-task-button" id="openModalButton">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M10.5 22.5C10.5 22.8978 10.658 23.2794 10.9393 23.5607C11.2206 23.842 11.6022 24 12 24C12.3978 24 12.7794 23.842 13.0607 23.5607C13.342 23.2794 13.5 22.8978 13.5 22.5V13.5H22.5C22.8978 13.5 23.2794 13.342 23.5607 13.0607C23.842 12.7794 24 12.3978 24 12C24 11.6022 23.842 11.2206 23.5607 10.9393C23.2794 10.658 22.8978 10.5 22.5 10.5H13.5V1.5C13.5 1.10218 13.342 0.720644 13.0607 0.43934C12.7794 0.158035 12.3978 0 12 0C11.6022 0 11.2206 0.158035 10.9393 0.43934C10.658 0.720644 10.5 1.10218 10.5 1.5V10.5H1.5C1.10218 10.5 0.720644 10.658 0.43934 10.9393C0.158035 11.2206 0 11.6022 0 12C0 12.3978 0.158035 12.7794 0.43934 13.0607C0.720644 13.342 1.10218 13.5 1.5 13.5H10.5V22.5Z"
+            fill="#F7F7F7" />
+        </svg>
+      </button>
+      <h1 class="main__title">TODO LIST</h1>
+      <div class="main__controls">
+        <label class="main__search">
+          <input class="main__search-input" id="searchInput" type="text" placeholder="Search note...">
+
+          <svg class="main__search-icon" viewBox="0 0 24 24">
+            <path
+              d="M21 21L16.65 16.65M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" />
+          </svg>
+        </label>
+
+        <div class="main__select-wrap">
+          <select class="main__select" id="filteredSelect">
+            <option value="all">ALL</option>
+            <option value="complete">COMPLETE</option>
+            <option value="incomplete">INCOMPLETE</option>
+          </select>
+        </div>
+
+      </div>
+      <ul class="main__tasks" id="mainTasks">
+      </ul>
+      <div class="main__empty" id="emptyBlock">
+        <div class="main__empty-img">
+          <img src="Detective-check-footprint 1.png" alt="Empty">
+        </div>
+        <p class="main__empty-text">Empty...</p>
+      </div>
+    </div>
+  </main>
+  <div class="modal" id="modal">
+    <p class="modal__title">NEW NOTE</p>
+    <input type="text" placeholder="Input your note..." id="modalInput" class="modal__input">
+    <div class="modal__actions">
+      <div class="modal__action-cancel">
+        <button class="button" id="buttonCloseModal">Cancel</button>
+      </div>
+      <div class="modal__action-apply">
+        <button class="button purple" id="applyButton">Apply</button>
+      </div>
+    </div>
+  </div>
+  <div class="replacemant-modal" id="replacemantModal">
+    <p class="modal__title">REPLACE NOTE NAME </p>
+    <input type="text" placeholder="Input your note..." id="replacemantModalInput" class="modal__input">
+    <div class="modal__actions">
+      <div class="modal__action-cancel">
+        <button class="button" id="replacemantButtonCloseModal">Cancel</button>
+      </div>
+      <div class="modal__action-apply">
+        <button class="button purple" id="replacemantApplyButton">Apply</button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
